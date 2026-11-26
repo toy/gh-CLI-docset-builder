@@ -7,7 +7,7 @@
   <meta http-equiv="content-language" content="en-gb">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="preload" href="../assets/fonts/Mona-Sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" type="text/css" href="../style.css%3Ff395b0710cad62184ce389c106f88e99d347ed84.css">
+  <link rel="stylesheet" type="text/css" href="../style.css%3Fc503d7abc0d80345a2b536d62945ad36a53e8462.css">
   
   
   <meta name="google-site-verification" content="c1kuD-K2HIVF635lypcsWPoD4kilo5-jA_wBFyT4uMY">
@@ -57,6 +57,13 @@ checks only those specific skills.</p>
 <p>Pinned skills (installed with <code class="language-plaintext highlighter-rouge">--pin</code>) are skipped with a notice.
 Use <code class="language-plaintext highlighter-rouge">--unpin</code> to clear the pinned version and include those skills
 in the update.</p>
+
+<p>A skill is only updated from the repository it was installed from. If
+its owner and name now belong to a different repository, for example
+after the original owner was renamed and someone else took the old name,
+the skill is not updated. Reinstall it to use the new repository.
+Skills installed by an earlier version of GitHub CLI have no recorded
+repository, so they are updated with a warning.</p>
 
 <p>Skills without GitHub metadata (e.g. installed manually or by another
 tool) are prompted for their source repository in interactive mode.

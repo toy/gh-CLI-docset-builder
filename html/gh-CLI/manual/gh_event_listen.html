@@ -7,7 +7,7 @@
   <meta http-equiv="content-language" content="en-gb">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="preload" href="../assets/fonts/Mona-Sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" type="text/css" href="../style.css%3Ff395b0710cad62184ce389c106f88e99d347ed84.css">
+  <link rel="stylesheet" type="text/css" href="../style.css%3Fc503d7abc0d80345a2b536d62945ad36a53e8462.css">
   
   
   <meta name="google-site-verification" content="c1kuD-K2HIVF635lypcsWPoD4kilo5-jA_wBFyT4uMY">
@@ -72,6 +72,9 @@ or separating types with commas:</p>
 
 <p>Events are thin single line JSON objects with their <code class="language-plaintext highlighter-rouge">data.api_url</code> pointing at the object that changed,
 such as the review, the pull request, or the check suite. Fetch it to learn what changed.</p>
+
+<p>An event can occasionally be delivered more than once. Reading the current state after each event, as above,
+keeps a repeated event harmless.</p>
 
 <p>A pull request usually has several check suites, and each one sends its own event when it completes, with
 its <code class="language-plaintext highlighter-rouge">data.conclusion</code>, such as <code class="language-plaintext highlighter-rouge">success</code> or <code class="language-plaintext highlighter-rouge">failure</code>. To wait for all checks,
